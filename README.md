@@ -1,0 +1,1 @@
+Weather project. Run backend with npm install & npm start.
