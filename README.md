@@ -1,7 +1,3 @@
-Sure! Here is a **clean, professional, GitHub-ready README.md** for your **Weather Search Application** project.
-You can copy–paste this directly into your GitHub repo.
-
----
 
 # 🌤️ Weather Search Application
 
@@ -82,22 +78,22 @@ weather-search/
 
 ---
 
-📦 Installation & Setup
+## 📦 Installation & Setup
 
- **1. Clone the repository**
+### **1. Clone the repository**
 
 ```bash
 git clone https://github.com/<your-username>/weather-search.git
 cd weather-search/backend
 ```
 
-**2. Install backend dependencies**
+### **2. Install backend dependencies**
 
 ```bash
 npm install
 ```
 
- **3. Set your OpenWeatherMap API key**
+### **3. Set your OpenWeatherMap API key**
 
 Get a free API key from [https://openweathermap.org/api](https://openweathermap.org/api)
 
@@ -127,13 +123,13 @@ Now open your browser:
 
 The backend also serves the frontend automatically.
 
+---
 
+## 🌐 API Documentation
 
- 🌐 API Documentation
+### **GET /api/weather?city={cityName}**
 
- **GET /api/weather?city={cityName}**
-
- Example:
+#### Example:
 
 ```
 GET http://localhost:3000/api/weather?city=Mumbai
@@ -170,7 +166,9 @@ GET http://localhost:3000/api/weather?city=Mumbai
 }
 ```
 
-🧠 Caching Logic
+---
+
+## 🧠 Caching Logic
 
 The backend uses a custom in-memory cache.
 
@@ -187,14 +185,19 @@ Environment variables:
 CACHE_TTL_MS=600000
 CACHE_MAX_ENTRIES=100
 ```
-🎨 Frontend Preview
+
+---
+
+## 🎨 Frontend Preview
 
 You can use this to add screenshots later:
 
 > **![UI Screenshot Placeholder](#)**
 > *(Add screenshots of your UI here after testing your project.)*
 
- 🧪 Testing
+---
+
+## 🧪 Testing
 
 Test the API using curl:
 
@@ -204,7 +207,9 @@ curl "http://localhost:3000/api/weather?city=London"
 
 Or use the frontend form in your browser.
 
-🚀 Deployment
+---
+
+## 🚀 Deployment
 
 The project is made to run locally as required.
 But can be deployed on:
@@ -217,20 +222,22 @@ But can be deployed on:
 
 If you want a **Dockerfile**, ask me!
 
-🤝 Contributing
+---
+
+## 🤝 Contributing
 
 Pull requests are welcome.
 For major features, please open an issue first to discuss.
 
-📄 License
+---
+
+## 📄 License
 
 This project is open-source under the **MIT License**.
 
- ✨ Author
+---
+
+## ✨ Author
 
 **Shruti Kasar**
 Developer — Weather Search Application (Coding Assignment)
-
-
-
-Just tell me!
